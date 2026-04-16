@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RP Infinite Games | Game Development Studio</title>
+    <meta name="description" content="RP Infinite Games - Creating boundless and immersive gaming experiences.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Animated Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="container nav-content">
+            <a href="#home" class="nav-logo">
+                <span class="gradient-text">RP</span> INFINITE
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#games" class="nav-link">Games</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link btn-primary-outline">Contact Us</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-logo-container reveal">
+                <!-- User's logo will be loaded here. Ensure it's placed in the root directory -->
+                <img src="logo.png" alt="RP Infinite Games Logo" class="hero-logo" onerror="this.onerror=null;this.classList.add('hide');document.getElementById('fallback-logo').classList.remove('hide');">
+                <div id="fallback-logo" class="fallback-logo hide">
+                    <span class="infinity-icon">∞</span>
+                </div>
+            </div>
+            
+            <h1 class="hero-title reveal delay-1">
+                Welcome to <br>
+                <span class="gradient-text">RP Infinite Games</span>
+            </h1>
+            <p class="hero-subtitle reveal delay-2">
+                Pushing the boundaries of reality. We forge unforgettable, visually stunning, and infinitely replayable worlds.
+            </p>
+            <div class="hero-cta reveal delay-3">
+                <a href="#games" class="btn btn-primary"><span>Explore Our Games</span></a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="games-section section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Our <span class="gradient-text">Masterpieces</span></h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="games-grid" style="max-width: 450px; margin: 0 auto;">
+                <!-- Mine Rush Game Card -->
+                <div class="game-card reveal">
+                    <div class="game-img-container">
+                        <img src="Mine Rush.jpeg" alt="Mine Rush Logo" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null;this.parentElement.innerHTML='<div class=\'game-placeholder bg-gradient\'>MINE RUSH</div>';">
+                    </div>
+                    <div class="game-info" style="text-align: center;">
+                        <h3 style="font-size: 1.8rem; margin-bottom: 0.8rem;">Mine Rush</h3>
+                        <p>An explosive mining adventure! Dig deep, avoid obstacles, and collect gems.</p>
+                        <a href="https://drive.google.com/file/d/15qfnh5ATgkyJ8R-U1BuRLj7cGFQhQl5L/view?usp=drivesdk" target="_blank" class="game-link" style="justify-content: center; margin-top: 1rem; font-size: 1.1rem;">Download Now <span>→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section">
+        <div class="container">
+            <div class="about-content grid-2-col">
+                <div class="about-text reveal">
+                    <h2 class="section-title">The <span class="gradient-text">Infinite</span> Dream</h2>
+                    <div class="title-underline left"></div>
+                    <p>At RP Infinite Games, our vision is simple: no boundaries. Founded by passionate creators, our studio focuses on dynamic gameplay, pushing aesthetics to their limits, and crafting code that fuels imagination.</p>
+                    <p>Whether you're a casual player or a hardcore gamer, we build experiences that stick with you forever.</p>
+                    <ul class="features-list">
+                        <li><span class="bullet"></span> Next-Gen Graphics</li>
+                        <li><span class="bullet"></span> Immersive Storytelling</li>
+                        <li><span class="bullet"></span> Infinite Possibilities</li>
+                    </ul>
+                </div>
+                <div class="about-visual reveal delay-1">
+                    <div class="infinity-graphic">
+                        <div class="circle cyan"></div>
+                        <div class="circle purple"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand reveal">
+                    <h2><span class="gradient-text">RP</span> INFINITE</h2>
+                    <p>Level up your reality.</p>
+                </div>
+                
+                <div class="footer-links reveal delay-1">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#games">Games</a></li>
+                        <li><a href="#about">About Studio</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact reveal delay-2">
+                    <h3>Contact</h3>
+                    <p><a href="mailto:rp6000141@gmail.com" style="color: inherit; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='var(--primary-color)'" onmouseout="this.style.color='inherit'">rp6000141@gmail.com</a></p>
+                    <p>Earth, Milky Way</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">X</a>
+                        <a href="#" class="social-icon">IG</a>
+                        <a href="#" class="social-icon">YT</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom reveal delay-3">
+                <p>&copy; 2026 RP Infinite Games. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
